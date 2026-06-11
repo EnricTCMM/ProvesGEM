@@ -41,7 +41,21 @@ class Program
         // altes coses
         canBuyPotion = leftoverGold >= 5 && poisoned == false;
         isCriticalSituation = energy <= 80.0 || poisoned == true;
-    
+
+        if (isCriticalSituation == true)
+        {
+            Console.ForegroundColor = ConsoleColor.DarkRed;
+            Console.WriteLine($"el {name} està en fotut");
+            Console.ResetColor();
+        }
+        else
+        {
+            Console.ForegroundColor = ConsoleColor.DarkGreen;
+            Console.WriteLine($"el {name} està de conya");
+            Console.ResetColor();
+        }
+        
+        
         Console.ReadKey();
     }
 }
